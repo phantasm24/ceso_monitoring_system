@@ -1,0 +1,141 @@
+body {
+    background-color: #2e4a9e !important;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("../images/bg2.png") center/cover no-repeat, #2e4a9e;
+    z-index: -1;
+    opacity: 0.1;
+}
+
+.box {
+    background-color: darkgoldenrod;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.5);
+    width: 90%;
+    max-width: 1000px;
+    min-height: 50vh;
+    height: auto;
+}
+
+.row {
+    height: 100%;
+    margin: 0;
+}
+
+.left-side {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left-side::before {
+    flex: 100px;
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 12px;
+    width: 100%;
+    height: 100%;
+    background-image: url("../images/sample.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1;
+    opacity: 0.5;
+    border-radius: 10px;
+}
+
+.ceso-logo {
+    max-width: 70%;
+    height: auto;
+    position: relative;
+    z-index: 2;
+}
+
+.right-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    margin-bottom: 20px;
+}
+
+.logo-img {
+    max-width: 80%;
+    height: auto;
+}
+
+.position-relative {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.toggle-password i {
+    font-size: 18px;
+    color: #666;
+}
+
+.toggle-password:hover i {
+    color: #333;
+}
+
+.btn-darkgold {
+    background-color: #432e9e !important;
+    color: white !important;
+    border: none !important;
+    padding: 10px !important;
+    width: 100% !important;
+    border-radius: 10px !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    transition: background-color 0.3s ease !important;
+    margin-bottom: 20px;
+}
+
+.btn-darkgold:hover {
+    background-color: #2e4a9e !important;
+}
+
+@media (min-width: 992px) { 
+    .ceso-logo {
+        max-width: 80%;
+    }
+}
+
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+    .left-side {
+        border-radius: 10px 10px 0 0;
+    }
+    .ceso-logo {
+        max-width: 40%;
+    }
+}
